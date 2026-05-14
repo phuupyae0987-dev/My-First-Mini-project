@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Form</title>
+    <style>
+        body{
+            background-color: rgb(238, 236, 233);
+        }
+        .content{
+            background-color: rgb(222, 220, 220);
+            width:400px;
+            margin: auto;
+            border-radius: 10px;
+            margin-top: 100px;
+            padding:10px;
+            padding-top: 10px;
+        }
+        .title{
+            text-align: center;
+            font-size: 25px;
+            padding: 10px;
+        }
+        label{
+            display: block;
+            padding: 0% 10px;
+        }
+        .user-input{
+            width: 86%;
+            padding: 10px 10px;
+            margin: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        .input {
+            margin: 6px;
+            padding-bottom: 8px;
+        }
+        .input span{
+            color: rgb(59, 59, 200);
+        }
+        .register button{
+            width: 92%;
+            padding: 10px 10px;
+            background-color: rgb(59, 59, 200);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            margin: 10px 10px;
+        }
+        footer{
+            text-align: center;
+            padding: 10px;
+        }
+        footer span{
+            color: rgb(59, 59, 200);
+        }
+    </style>
+</head>
+<body>
+    <div class="content">
+        <div class="title">Register Form</div>
+        <div class="input-group">
+            <label for="">Username:</label>
+                <input type="text" class="user-input">
+            
+        </div>
+        <div class="input-group">
+            <label for="">E-mail:</label>
+                <input type="emaill" class="user-input"   >
+            
+        </div><div class="input-group">
+            <label for="">Password:</label>
+                <input type="password" class="user-input" >
+            
+        </div><div class="input-group">
+            <label for="">Password Again:</label>
+                <input type="password" class="user-input"  >
+            
+        </div>
+        <div class="input">
+            <input type="checkbox">I agree to the <span>
+                terms and services
+            </span>
+        </div>
+        <div class="register">
+            <button>Register</button>
+        </div>
+        <footer>Already member? <span>Login Here!</span></footer>
+    </div>
+</body>
+</html>
